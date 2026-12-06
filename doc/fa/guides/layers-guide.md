@@ -65,5 +65,5 @@ found in the LICENSE file in the root of this package.
 - حاصل یک جلسه را در مخزن مدیریت پروژه بنویسید؛
   [راهنمای مخزن PM](pm-repo-guide.md#use-the-design-layers) از لایهٔ
   `dna_plan` را ببینید، اگر مخزن آن را دارد
-- هر تصمیم در یک فایل در `concepts/decisions`؛ هر چیز دیگر در فایل
+- هر تصمیم در یک فایل در `decisions`؛ هر چیز دیگر در فایل
   موضوع (topic)، UX، هدف یا نیازمندی‌ها (requirements) که به آن تعلق دارد
