@@ -66,5 +66,5 @@ Lösungsraum — bewusste Entscheidungen darüber, was gebaut wird:
 - Das Ergebnis einer Sitzung ins Projektmanagement-Repo schreiben, siehe
   den [PM-Repo-Leitfaden](pm-repo-guide.md#use-the-design-layers) der
   Ebene `dna_plan`, falls das Repo sie hat
-- Eine Entscheidung pro Datei in `concepts/decisions`; alles andere in die
+- Eine Entscheidung pro Datei in `decisions`; alles andere in die
   Topic-, UX-, Ziel- oder Requirements-Datei, zu der es gehört

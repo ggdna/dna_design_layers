@@ -62,5 +62,5 @@ Solution space — deliberate decisions about what to build:
 - Write the residue of a session into the project management repo, see the
   [PM repo guide](pm-repo-guide.md#use-the-design-layers) of the
   `dna_plan` layer, if the repo has it
-- One decision per file in `concepts/decisions`; everything else in the
+- One decision per file in `decisions`; everything else in the
   topic, ux, goal or requirements file it belongs to
