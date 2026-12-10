@@ -15,7 +15,7 @@
       "ecosystem": null,
       "resolvedVersion": null,
       "via": null,
-      "hash": "0x2a07a1d3625e2a23"
+      "hash": "0x08b5dd78926f4d57"
     }
   ],
   "claude": {
@@ -26,6 +26,7 @@
   "baseVersion": "1.18.0",
   "baseHash": "0x6883da335b415f9d",
   "configHash": "0x8a6cdf2ac30ae263",
+  "gitignoreHash": "0x1b0ee74d5e941279",
   "instances": [
     {
       "path": ".claude/skills/layers-conceptual-model/SKILL.md",
@@ -64,8 +65,12 @@
       "hash": "0xf0cff0d7f185e4c5"
     },
     {
+      "path": ".pubignore",
+      "hash": "0x3c095b1cd462de26"
+    },
+    {
       "path": "doc/de/guides/layers-guide.md",
-      "hash": "0x213ca23d55b1e66c"
+      "hash": "0xd64e53d39b8385fb"
     },
     {
       "path": "doc/de/guides/layers/conceptual-model-guide.md",
@@ -101,7 +106,7 @@
     },
     {
       "path": "doc/en/guides/layers-guide.md",
-      "hash": "0x8a6251ba719ab6d5"
+      "hash": "0x6e1b8c3d430194da"
     },
     {
       "path": "doc/en/guides/layers/conceptual-model-guide.md",
@@ -137,7 +142,7 @@
     },
     {
       "path": "doc/fa/guides/layers-guide.md",
-      "hash": "0x07b0a6c45bcc2087"
+      "hash": "0x3c19607ed4505f42"
     },
     {
       "path": "doc/fa/guides/layers/conceptual-model-guide.md",
